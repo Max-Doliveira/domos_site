@@ -1,5 +1,5 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/USUARIO/public_html/
+    - export DEPLOYPATH=/home/raph9861/public_html/
     - /bin/cp index.html $DEPLOYPATH
