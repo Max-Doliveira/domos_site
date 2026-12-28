@@ -3,3 +3,7 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home4/raph9861/public_html/
     - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp script.js $DEPLOYPATH
+    - /bin/cp style.css $DEPLOYPATH
+    - /bin/cp contact.css $DEPLOYPATH
+gi
